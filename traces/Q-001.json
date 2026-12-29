@@ -1,0 +1,8 @@
+{
+    "id": "Q-001",
+    "model": "gemini-3.5-flash-lite",
+    "status": "Stub",
+    "plan": [],
+    "revisions": [],
+    "tool_calls": []
+}

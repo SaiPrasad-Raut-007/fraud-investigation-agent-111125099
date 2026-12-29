@@ -1,0 +1,22 @@
+[
+    {
+        "id": "Q-001",
+        "verdict": "needs_human_review",
+        "confidence": 0.0,
+        "evidence": [],
+        "accounts_flagged": [],
+        "plan_revisions": 0,
+        "tool_calls": [],
+        "total_cost": 0
+    },
+    {
+        "id": "Q-002",
+        "verdict": "needs_human_review",
+        "confidence": 0.0,
+        "evidence": [],
+        "accounts_flagged": [],
+        "plan_revisions": 0,
+        "tool_calls": [],
+        "total_cost": 0
+    }
+]
